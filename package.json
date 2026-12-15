@@ -1,0 +1,34 @@
+{
+  "name": "hibr",
+  "version": "1.0.0",
+  "description": "حبر (Hibr) — مساحة إبداعية مستقلة من الجزائر. Backend API with Node.js, Express, SQLite.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "init-db": "node -e \"require('./server.js'); console.log('DB initialized'); process.exit(0);\""
+  },
+  "keywords": [
+    "hibr",
+    "algeria",
+    "creative",
+    "marketing",
+    "api",
+    "sqlite"
+  ],
+  "author": "Hibr Studio",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^8.7.6",
+    "express-session": "^1.18.0",
+    "express-validator": "^7.1.0",
+    "helmet": "^9.0.0",
+    "sqlite3": "^5.1.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

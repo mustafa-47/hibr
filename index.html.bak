@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="حبر — مساحة إبداعية مستقلة في التسويق وصناعة الأفكار من الجزائر. نجرب الأفكار بصدق، قريباً من الناس.">
+  <meta name="theme-color" content="#1934D1">
+  <title>حبر | أفكار تتكلم بلسان الشارع</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="التنقل الرئيسي">
+      <a class="brand" href="#top" aria-label="حبر - الصفحة الرئيسية">
+        <img src="logo.svg" alt="شعار حبر" class="brand-mark" width="38" height="38" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';">
+        <span class="brand-mark-fallback" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2l3.5 6.5L26 10l-5 5.5L22.5 24 16 20l-6.5 4L11 15.5 6 10l6.5-1.5L16 2z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            <circle cx="16" cy="14" r="2.5" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-name">حبر</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#lab">مختبر الأفكار</a></li>
+          <li><a class="nav-link" href="#services">ما أقدمه</a></li>
+          <li><a class="nav-link" href="#about">عن حبر</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta" href="#contact">
+          <span>لنجرّب فكرة معاً</span>
+          <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" aria-label="المقدمة">
+      <div class="hero-pattern" aria-hidden="true">
+        <svg class="zellige zellige-hero" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="zelligePattern" x="0" y="0" width="120" height="120" patternUnits="userSpaceOnUse">
+              <g fill="none" stroke="#1934D1" stroke-width="0.8">
+                <!-- 8-point star motif -->
+                <path d="M60 10 L70 30 L90 30 L74 44 L80 64 L60 52 L40 64 L46 44 L30 30 L50 30 Z"/>
+                <path d="M60 10 L60 30 M90 30 L70 30 M80 64 L74 44 M40 64 L60 52 M30 30 L46 44"/>
+                <circle cx="60" cy="60" r="8"/>
+                <path d="M0 60 L30 60 M90 60 L120 60 M60 0 L60 10 M60 110 L60 120"/>
+                <path d="M10 10 L30 30 M90 30 L110 10 M10 110 L30 90 M90 90 L110 110"/>
+                <rect x="22" y="52" width="16" height="16" transform="rotate(45 30 60)"/>
+                <rect x="82" y="52" width="16" height="16" transform="rotate(45 90 60)"/>
+                <path d="M30 0 L30 10 L10 10 M90 0 L90 10 L110 10 M30 120 L30 110 L10 110 M90 120 L90 110 L110 110"/>
+              </g>
+              <g fill="#1934D1" opacity="0.35">
+                <circle cx="30" cy="30" r="1.5"/>
+                <circle cx="90" cy="30" r="1.5"/>
+                <circle cx="30" cy="90" r="1.5"/>
+                <circle cx="90" cy="90" r="1.5"/>
+                <circle cx="60" cy="60" r="1.5"/>
+              </g>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#zelligePattern)"/>
+        </svg>
+      </div>
+      <div class="hero-grid-lines" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span>مساحة إبداعية مستقلة من الجزائر</span>
+          </p>
+          <h1 class="hero-title">
+            <span class="hero-title-line">أفكارٌ تُولَد</span>
+            <span class="hero-title-line">من <span class="ink-stroke">الشارع</span>،</span>
+            <span class="hero-title-line hero-title-line-muted">لا من القوالب.</span>
+          </h1>
+          <p class="hero-lead">
+            <strong>حبر</strong> مساحة أستكشف فيها التسويق وصناعة الأفكار من قلب المجتمع الجزائري.
+            لا وعود كبيرة ولا قوالب جاهزة — فقط تجارب صادقة، فكرةً وراء فكرة.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#lab">
+              <span>استكشف التجارب</span>
+              <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#contact">
+              <span>تواصل معي</span>
+            </a>
+          </div>
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-num">01</span>
+              <span class="meta-label">مبدع مستقل</span>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-num">∞</span>
+              <span class="meta-label">أفكار قابلة للتجربة</span>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-num">DZ</span>
+              <span class="meta-label">نبض جزائري</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card">
+            <div class="hero-card-top">
+              <span class="card-tag">مذكرة إبداعية</span>
+              <span class="card-date">2026</span>
+            </div>
+            <div class="hero-card-body">
+              <p class="hero-card-quote">"الفكرة الصادقة القريبة من الناس، أقوى من ألف حملة مصقولة."</p>
+              <div class="hero-card-sig">
+                <span class="sig-line"></span>
+                <span class="sig-name">حبر</span>
+              </div>
+            </div>
+            <div class="hero-card-zellige">
+              <svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+                <g fill="none" stroke="#1934D1" stroke-width="0.9">
+                  <circle cx="120" cy="120" r="90"/>
+                  <circle cx="120" cy="120" r="60"/>
+                  <circle cx="120" cy="120" r="30"/>
+                  <path d="M120 30 L145 75 L195 75 L155 105 L170 150 L120 122 L70 150 L85 105 L45 75 L95 75 Z"/>
+                  <path d="M120 30 L120 210 M30 120 L210 120 M56 56 L184 184 M184 56 L56 184"/>
+                  <rect x="90" y="90" width="60" height="60" transform="rotate(45 120 120)"/>
+                </g>
+                <circle cx="120" cy="120" r="6" fill="#1934D1" opacity="0.25"/>
+              </svg>
+            </div>
+          </div>
+          <div class="hero-float-note">
+            <span class="float-dot"></span>
+            <span>بداية صادقة. رحلة طويلة.</span>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#lab" aria-label="التمرير إلى الأسفل">
+        <span class="scroll-hint-text">اكتشف</span>
+        <span class="scroll-hint-line"></span>
+      </a>
+    </section>
+    <!-- ==================== MARQUEE ==================== -->
+    <div class="marquee" aria-label="عبارات ملهمة">
+      <div class="marquee-track">
+        <span class="marquee-item">فكرة جريئة</span>
+        <span class="marquee-star" aria-hidden="true">✦</span>
+        <span class="marquee-item">قريبة من الناس</span>
+        <span class="marquee-star" aria-hidden="true">✦</span>
+        <span class="marquee-item">تجربة قبل التكرار</span>
+        <span class="marquee-star" aria-hidden="true">✦</span>
+        <span class="marquee-item">صوت جزائري</span>
+        <span class="marquee-star" aria-hidden="true">✦</span>
+        <span class="marquee-item">بلا قوالب جاهزة</span>
+        <span class="marquee-star" aria-hidden="true">✦</span>
+        <span class="marquee-item">التسويق حكاية</span>
+        <span class="marquee-star" aria-hidden="true">✦</span>
+        <span class="marquee-item">فكرة جريئة</span>
+        <span class="marquee-star" aria-hidden="true">✦</span>
+        <span class="marquee-item">قريبة من الناس</span>
+        <span class="marquee-star" aria-hidden="true">✦</span>
+        <span class="marquee-item">تجربة قبل التكرار</span>
+        <span class="marquee-star" aria-hidden="true">✦</span>
+        <span class="marquee-item">صوت جزائري</span>
+        <span class="marquee-star" aria-hidden="true">✦</span>
+        <span class="marquee-item">بلا قوالب جاهزة</span>
+        <span class="marquee-star" aria-hidden="true">✦</span>
+        <span class="marquee-item">التسويق حكاية</span>
+        <span class="marquee-star" aria-hidden="true">✦</span>
+      </div>
+    </div>
+
+    <!-- ==================== CONCEPT LAB ==================== -->
+    <section class="section section-lab" id="lab" aria-labelledby="lab-heading">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>مختبر الأفكار</span></p>
+            <h2 class="section-title" id="lab-heading">أفكار على الورق،<br><span class="title-muted">جاهزة للحياة.</span></h2>
+          </div>
+          <p class="section-lead">
+            لأن البداية الصادقة لا تدّعي ما لم يحدث بعد، هنا أشارك مفاهيم إبداعية
+            تخيلية صممتها كتمارين حقيقية — كل واحدة تحمل مشكلة، فكرة، وطريقة تنفيذ ممكنة.
+          </p>
+        </div>
+
+        <div class="lab-grid">
+          <!-- Concept 1 -->
+          <article class="concept-card">
+            <div class="concept-visual concept-visual-1" aria-hidden="true">
+              <span class="concept-num">01</span>
+              <svg class="concept-motif" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <g fill="none" stroke="currentColor" stroke-width="0.9">
+                  <circle cx="100" cy="100" r="70"/><circle cx="100" cy="100" r="45"/>
+                  <path d="M100 30 L118 68 L160 68 L126 92 L138 132 L100 108 L62 132 L74 92 L40 68 L82 68 Z"/>
+                  <path d="M100 30v140M30 100h140"/>
+                </g>
+              </svg>
+            </div>
+            <div class="concept-body">
+              <div class="concept-meta">
+                <span class="badge">تجربة إبداعية / Concept</span>
+                <span class="concept-domain">مقهى محلي</span>
+              </div>
+              <h3 class="concept-title">"قهوة الجيران"</h3>
+              <p class="concept-desc">
+                حملة لمقهى حيّ في الجزائر العاصمة تجعل كل فنجان سبباً للحكي. الفكرة: طاولات عليها أسئلة محلية خفيفة، وزبائن يتركون "وصفة اليوم" على الحائط.
+              </p>
+              <div class="concept-details">
+                <div class="detail-row">
+                  <span class="detail-label">الجمهور</span>
+                  <span class="detail-value">شباب وموظفو الحي، 18–35</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">التنفيذ</span>
+                  <span class="detail-value">قصص إنستغرام يومية + ركن حائط داخل المقهى + بطاقة ولاء ورقية بطابع محلي</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Concept 2 -->
+          <article class="concept-card">
+            <div class="concept-visual concept-visual-2" aria-hidden="true">
+              <span class="concept-num">02</span>
+              <svg class="concept-motif" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <g fill="none" stroke="currentColor" stroke-width="0.9">
+                  <rect x="40" y="40" width="120" height="120" rx="2"/>
+                  <rect x="60" y="60" width="80" height="80" rx="2" transform="rotate(45 100 100)"/>
+                  <circle cx="100" cy="100" r="28"/>
+                  <path d="M100 40v120M40 100h120"/>
+                </g>
+              </svg>
+            </div>
+            <div class="concept-body">
+              <div class="concept-meta">
+                <span class="badge">تجربة إبداعية / Concept</span>
+                <span class="concept-domain">علامة حرفية</span>
+              </div>
+              <h3 class="concept-title">"يد صنعَت"</h3>
+              <p class="concept-desc">
+                هوية وسرد لعلامة حرفية جزائرية تبيع الفخار والنسيج. الفكرة: تحويل كل قطعة إلى شخصية — اسم، حكاية، وصوت الحرفة نفسها.
+              </p>
+              <div class="concept-details">
+                <div class="detail-row">
+                  <span class="detail-label">الجمهور</span>
+                  <span class="detail-value">محبو المنتجات الأصيلة وهدايا التميز، محلياً وخارجياً</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">التنفيذ</span>
+                  <span class="detail-value">سلسلة فيديو قصيرة "صوت الحرفة" + بطاقة حكاية مع كل منتج + تغليف يحمل نقشاً محلياً</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Concept 3 -->
+          <article class="concept-card">
+            <div class="concept-visual concept-visual-3" aria-hidden="true">
+              <span class="concept-num">03</span>
+              <svg class="concept-motif" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <g fill="none" stroke="currentColor" stroke-width="0.9">
+                  <polygon points="100,25 165,62.5 165,137.5 100,175 35,137.5 35,62.5"/>
+                  <polygon points="100,55 135,77.5 135,122.5 100,145 65,122.5 65,77.5"/>
+                  <path d="M100 25v30M100 145v30M35 62.5l30 15M135 122.5l30 15M165 62.5l-30 15M65 122.5l-30 15"/>
+                  <circle cx="100" cy="100" r="12"/>
+                </g>
+              </svg>
+            </div>
+            <div class="concept-body">
+              <div class="concept-meta">
+                <span class="badge">تجربة إبداعية / Concept</span>
+                <span class="concept-domain">تطبيق توصيل محلي</span>
+              </div>
+              <h3 class="concept-title">"وصلها بالخير"</h3>
+              <p class="concept-desc">
+                حملة إطلاق لتطبيق توصيل جزائري تريد كسر حاجز الثقة. الفكرة: إظهار الوجوه الحقيقية خلف التوصيل وجعل الزبون يتابع الرحلة كأنه يرسل مع جار.
+              </p>
+              <div class="concept-details">
+                <div class="detail-row">
+                  <span class="detail-label">الجمهور</span>
+                  <span class="detail-value">عائلات وموظفون في المدن الكبرى، 22–45</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">التنفيذ</span>
+                  <span class="detail-value">سلسلة "تعرف على الموصّل" + وعد شفافية وقت الوصول + محتوى UGC من تجارب الزبائن</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Concept 4 -->
+          <article class="concept-card">
+            <div class="concept-visual concept-visual-4" aria-hidden="true">
+              <span class="concept-num">04</span>
+              <svg class="concept-motif" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <g fill="none" stroke="currentColor" stroke-width="0.9">
+                  <path d="M100 20 L120 55 L160 40 L140 80 L180 100 L140 120 L160 160 L120 145 L100 180 L80 145 L40 160 L60 120 L20 100 L60 80 L40 40 L80 55 Z"/>
+                  <circle cx="100" cy="100" r="35"/>
+                  <circle cx="100" cy="100" r="18"/>
+                </g>
+              </svg>
+            </div>
+            <div class="concept-body">
+              <div class="concept-meta">
+                <span class="badge">تجربة إبداعية / Concept</span>
+                <span class="concept-domain">مبادرة شبابية</span>
+              </div>
+              <h3 class="concept-title">"فكرتك تستاهل"</h3>
+              <p class="concept-desc">
+                حملة توعية لمبادرة تدعم الشباب أصحاب الأفكار. الفكرة: كسر وهم "لازم تكون كامل" عبر عرض أفكار بدأت ناقصة ثم كبرت، بلسان جزائري بسيط.
+              </p>
+              <div class="concept-details">
+                <div class="detail-row">
+                  <span class="detail-label">الجمهور</span>
+                  <span class="detail-value">طلبة وحاملو مشاريع ناشئة، 18–30</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">التنفيذ</span>
+                  <span class="detail-value">ريلز قصيرة بصيغة "قبل/بعد الفكرة" + قالب قصص قابل للمشاركة + لقاءات حية مع مؤسسين محليين</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="lab-note">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:-3px;flex-shrink:0"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <span>هذه مفاهيم إبداعية (Concepts) صُممت للعرض والتجربة — وليست حملات لعملاء حقيقيين. الشفافية جزء من هوية حبر.</span>
+        </p>
+      </div>
+    </section>
+    <!-- ==================== ZELLIGE DIVIDER ==================== -->
+    <div class="zellige-divider" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <defs>
+          <pattern id="zelligeDivider" x="0" y="0" width="80" height="80" patternUnits="userSpaceOnUse">
+            <g fill="none" stroke="#1934D1" stroke-width="0.7">
+              <path d="M40 0 L50 20 L70 20 L54 34 L60 54 L40 42 L20 54 L26 34 L10 20 L30 20 Z"/>
+              <path d="M0 40 L10 40 M70 40 L80 40 M40 70 L40 80"/>
+              <circle cx="0" cy="0" r="6"/>
+              <circle cx="80" cy="0" r="6"/>
+              <circle cx="0" cy="80" r="6"/>
+              <circle cx="80" cy="80" r="6"/>
+            </g>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#zelligeDivider)"/>
+      </svg>
+    </div>
+
+    <!-- ==================== SERVICES / WHAT I EXPLORE ==================== -->
+    <section class="section section-services" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>ما أقدمه</span></p>
+            <h2 class="section-title" id="services-heading">مجالات أستكشفها<br><span class="title-muted">بشغف وتجريب.</span></h2>
+          </div>
+          <p class="section-lead">
+            ليست قائمة خدمات جامدة، بل مساحات أحب العمل فيها. كل مشروع فرصة لأتعلم شيئاً جديداً وأصنع له حلاً يليق به.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 26l4-10 6 6 10-4-6-12-14 20z"/>
+                <path d="M10 16l6 6"/>
+                <circle cx="22" cy="10" r="3"/>
+              </svg>
+            </div>
+            <h3 class="service-title">صناعة الأفكار والحملات</h3>
+            <p class="service-desc">أفكار حملة تنطلق من فهم حقيقي للسياق الجزائري — من المشكلة إلى الفكرة إلى خطة تنفيذ واضحة.</p>
+            <span class="service-index" aria-hidden="true">01</span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 7h22M5 13h14M5 19h10M5 25h6"/>
+                <path d="M23 17l4 4-6 6H17v-4l6-6z"/>
+              </svg>
+            </div>
+            <h3 class="service-title">كتابة المحتوى والسرد القصصي</h3>
+            <p class="service-desc">كلمات بلهجة قريبة، تحكي قصة العلامة بدون تصنّع، وتترك أثراً في من يقرأها.</p>
+            <span class="service-index" aria-hidden="true">02</span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 4l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1 3-6z"/>
+                <circle cx="16" cy="14" r="2"/>
+              </svg>
+            </div>
+            <h3 class="service-title">بناء الهوية والرسالة</h3>
+            <p class="service-desc">مساعدة المشروع الصغير ليعرف من هو، لمن يتكلم، وما الشيء الذي يجعله مختلفاً بحق.</p>
+            <span class="service-index" aria-hidden="true">03</span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="6" width="24" height="16" rx="2"/>
+                <path d="M10 26h12M16 22v4"/>
+                <path d="M11 14l3 3 7-7"/>
+              </svg>
+            </div>
+            <h3 class="service-title">التجارب الرقمية والإبداعية</h3>
+            <p class="service-desc">أفكار محتوى وتجارب تفاعلية على المنصات الرقمية، مبنية على الملاحظة لا على التقليد.</p>
+            <span class="service-index" aria-hidden="true">04</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MANIFESTO / ABOUT ==================== -->
+    <section class="section section-manifesto" id="about" aria-labelledby="about-heading">
+      <div class="manifesto-pattern" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" class="zellige zellige-manifesto">
+          <defs>
+            <pattern id="zelligeManifesto" x="0" y="0" width="140" height="140" patternUnits="userSpaceOnUse">
+              <g fill="none" stroke="#FFFFFF" stroke-width="0.8">
+                <path d="M70 10 L84 38 L114 38 L90 58 L98 86 L70 68 L42 86 L50 58 L26 38 L56 38 Z"/>
+                <circle cx="70" cy="70" r="18"/>
+                <circle cx="70" cy="70" r="45"/>
+                <path d="M70 0 L70 10 M70 130 L70 140 M0 70 L10 70 M130 70 L140 70"/>
+                <path d="M10 10 L26 26 M114 26 L130 10 M10 130 L26 114 M114 114 L130 130"/>
+                <rect x="58" y="58" width="24" height="24" transform="rotate(45 70 70)"/>
+                <path d="M0 0 L26 26 M140 0 L114 26 M0 140 L26 114 M140 140 L114 114"/>
+              </g>
+              <g fill="#FFFFFF" opacity="0.5">
+                <circle cx="70" cy="70" r="2"/>
+                <circle cx="0" cy="0" r="2"/>
+                <circle cx="140" cy="0" r="2"/>
+                <circle cx="0" cy="140" r="2"/>
+                <circle cx="140" cy="140" r="2"/>
+              </g>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#zelligeManifesto)"/>
+        </svg>
+      </div>
+
+      <div class="container manifesto-inner">
+        <div class="manifesto-header">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-line" aria-hidden="true"></span><span>عن حبر</span></p>
+          <h2 class="section-title section-title-light" id="about-heading">البداية الصادقة<br>أجمل من ادّعاء الكمال.</h2>
+        </div>
+
+        <div class="manifesto-body">
+          <div class="manifesto-text">
+            <p class="manifesto-lead">
+              "حبر" لم يبدأ من مكتب فاخر ولا من قائمة عملاء طويلة. بدأ من شغف حقيقي بفكرة بسيطة:
+              <em>لماذا لا نتكلم مع الناس كما هم، لا كما تتخيلهم العروض التقديمية؟</em>
+            </p>
+            <p>
+              أنا مبدع مستقل من الجزائر، في بداية الطريق. أؤمن أن الفكرة القريبة من نبض الشارع أقوى
+              من ألف شعار محفوظ، وأن المشروع الصغير يستحق تفكيراً إبداعياً بقدر ما يستحقه الكبير.
+            </p>
+            <p>
+              لا أعدك بمعادلات سحرية. أعدك أن أجلس معك، أفهم جمهورك، وأجرّب معك أفكاراً صادقة
+              حتى نصل لما يستحق أن يُقال.
+            </p>
+            <div class="manifesto-signature">
+              <span class="sig-mark" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M24 4l4 8 9 1.5-6.5 6.5 1.5 9L24 24.5 16 29l1.5-9L11 13.5 20 12l4-8z" stroke="currentColor" stroke-width="1.2"/>
+                  <circle cx="24" cy="20" r="3" fill="currentColor" fill-opacity="0.4"/>
+                </svg>
+              </span>
+              <div>
+                <p class="sig-title">حبر</p>
+                <p class="sig-sub">مبدع مستقل — الجزائر</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="manifesto-values">
+            <div class="value-item">
+              <span class="value-num">٠١</span>
+              <div>
+                <h3 class="value-title">الصدق أولاً</h3>
+                <p class="value-desc">أفضّل فكرة صغيرة صادقة على وعود كبيرة فارغة.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <span class="value-num">٠٢</span>
+              <div>
+                <h3 class="value-title">القرب من الناس</h3>
+                <p class="value-desc">أفضل فكرة تولد من فهم حقيقي للمجتمع، لا من مكتب مغلق.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <span class="value-num">٠٣</span>
+              <div>
+                <h3 class="value-title">التجربة بشجاعة</h3>
+                <p class="value-desc">كل فكرة جيدة كانت يوماً مجرّد تجربة. أنا لا أخاف التجريب.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section section-contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-inner">
+        <div class="contact-intro">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>تواصل معي</span></p>
+          <h2 class="section-title" id="contact-heading">عندك فكرة؟<br><span class="title-muted">خلّينا نجرّبوها.</span></h2>
+          <p class="section-lead">
+            سواء كانت فكرة أولية، مشروعاً صغيراً يريد صوتاً، أو مجرد فضول — أرحّب بالحديث.
+            أول خطوة دائماً بسيطة.
+          </p>
+
+          <div class="contact-channels">
+            <a class="channel" href="mailto:hello@hibr.studio">
+              <span class="channel-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6h16v12H4z"/><path d="M22 6l-10 7L2 6"/></svg>
+              </span>
+              <span class="channel-body">
+                <span class="channel-label">البريد الإلكتروني</span>
+                <span class="channel-value">hello@hibr.studio</span>
+              </span>
+            </a>
+            <a class="channel" href="https://instagram.com/" target="_blank" rel="noopener noreferrer">
+              <span class="channel-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>
+              </span>
+              <span class="channel-body">
+                <span class="channel-label">إنستغرام</span>
+                <span class="channel-value" dir="ltr">@hibr.studio</span>
+              </span>
+            </a>
+          </div>
+
+          <p class="contact-promise">
+            <span class="promise-dot" aria-hidden="true"></span>
+            أقرأ كل رسالة بنفسي، وأرد بصدق.
+          </p>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="name" class="form-label">الاسم</label>
+              <input type="text" id="name" name="name" class="form-input" autocomplete="name" placeholder="كيف أناديك؟" required aria-required="true" aria-describedby="name-error">
+              <p class="field-error" id="name-error" role="status" aria-live="polite"></p>
+            </div>
+            <div class="form-field">
+              <label for="email" class="form-label">البريد الإلكتروني</label>
+              <input type="email" id="email" name="email" class="form-input" autocomplete="email" inputmode="email" placeholder="example@mail.com" dir="ltr" required aria-required="true" aria-describedby="email-error">
+              <p class="field-error" id="email-error" role="status" aria-live="polite"></p>
+            </div>
+            <div class="form-field">
+              <label for="subject" class="form-label">الموضوع <span class="optional">(اختياري)</span></label>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="فكرة، تعاون، أو مجرد سؤال">
+            </div>
+            <div class="form-field">
+              <label for="message" class="form-label">رسالتك</label>
+              <textarea id="message" name="message" class="form-input form-textarea" rows="5" placeholder="احكِ لي عن فكرتك أو مشروعك..." required aria-required="true" aria-describedby="message-error"></textarea>
+              <p class="field-error" id="message-error" role="status" aria-live="polite"></p>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span class="btn-text">أرسل الرسالة</span>
+              <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <p class="form-note">بالإرسال، سيفتح بريدك الإلكتروني برسالة جاهزة — بدون أي تتبع.</p>
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-mark">
+          <span class="footer-logo" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 2l3.5 6.5L26 10l-5 5.5L22.5 24 16 20l-6.5 4L11 15.5 6 10l6.5-1.5L16 2z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+              <circle cx="16" cy="14" r="2.5" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="footer-name">حبر</span>
+        </div>
+        <p class="footer-tagline">أفكار تتكلم بلسان الشارع.</p>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">تصفّح</p>
+        <ul class="footer-links">
+          <li><a href="#lab">مختبر الأفكار</a></li>
+          <li><a href="#services">ما أقدمه</a></li>
+          <li><a href="#about">عن حبر</a></li>
+          <li><a href="#contact">تواصل معي</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">تواصل</p>
+        <ul class="footer-links">
+          <li><a href="mailto:hello@hibr.studio">hello@hibr.studio</a></li>
+          <li><a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" dir="ltr">@hibr.studio</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="footer-copy">© <span id="year"></span> حبر. صُنع بشغف في الجزائر.</p>
+      <p class="footer-note">بداية صغيرة، أفكار كبيرة.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

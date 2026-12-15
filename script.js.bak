@@ -1,0 +1,269 @@
+/**
+ * حبر (Hibr) — Interactions
+ * - Mobile nav toggle
+ * - Header scroll state
+ * - Smooth in-page scroll with header offset
+ * - Scroll reveal
+ * - Contact form validation + mailto handoff
+ * - Footer year
+ */
+(function () {
+  'use strict';
+
+  const header = document.getElementById('site-header');
+  const toggle = document.getElementById('nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  const navLinks = Array.from(document.querySelectorAll('.nav-link, .nav-cta[href^="#"]'));
+  const yearEl = document.getElementById('year');
+
+  // ---------- Footer year ----------
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  // ---------- Header scroll ----------
+  function onScroll() {
+    if (!header) return;
+    header.classList.toggle('scrolled', window.scrollY > 10);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // ---------- Mobile nav ----------
+  function openNav() {
+    if (!menu || !toggle) return;
+    menu.classList.add('open');
+    toggle.classList.add('active');
+    toggle.setAttribute('aria-expanded', 'true');
+    toggle.setAttribute('aria-label', 'إغلاق القائمة');
+    document.body.classList.add('nav-open');
+  }
+  function closeNav() {
+    if (!menu || !toggle) return;
+    menu.classList.remove('open');
+    toggle.classList.remove('active');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', 'فتح القائمة');
+    document.body.classList.remove('nav-open');
+  }
+
+  if (toggle) {
+    toggle.addEventListener('click', function () {
+      const isOpen = menu && menu.classList.contains('open');
+      if (isOpen) closeNav(); else openNav();
+    });
+  }
+
+  // Close on Escape
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && menu && menu.classList.contains('open')) {
+      closeNav();
+      toggle.focus();
+    }
+  });
+
+  // Close when clicking outside
+  document.addEventListener('click', function (e) {
+    if (!menu || !toggle) return;
+    if (!menu.classList.contains('open')) return;
+    const within = header && header.contains(e.target);
+    if (!within) closeNav();
+  });
+
+  // Reset nav on desktop resize
+  let resizeTimer;
+  window.addEventListener('resize', function () {
+    window.clearTimeout(resizeTimer);
+    resizeTimer = window.setTimeout(function () {
+      if (window.innerWidth > 720) {
+        closeNav();
+      }
+    }, 100);
+  });
+
+  // ---------- Smooth anchor scroll with offset ----------
+  function getHeaderOffset() {
+    return header ? header.offsetHeight + 20 : 100;
+  }
+
+  function smoothScrollTo(target) {
+    const el = document.querySelector(target);
+    if (!el) return;
+    const top = el.getBoundingClientRect().top + window.scrollY - getHeaderOffset();
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({
+      top: Math.max(top, 0),
+      behavior: prefersReduced ? 'auto' : 'smooth'
+    });
+  }
+
+  document.addEventListener('click', function (e) {
+    const link = e.target.closest('a[href^="#"]');
+    if (!link) return;
+    const href = link.getAttribute('href');
+    if (!href || href === '#') return;
+    const target = document.querySelector(href);
+    if (!target) return;
+    e.preventDefault();
+    closeNav();
+    smoothScrollTo(href);
+    // Update hash without jump
+    history.pushState(null, '', href);
+  });
+
+  // ---------- Scroll reveal ----------
+  const revealTargets = [
+    '.concept-card',
+    '.service-card',
+    '.value-item',
+    '.contact-channel',
+    '.manifesto-lead',
+    '.manifesto-text > p',
+    '.manifesto-signature',
+    '.lab-note'
+  ];
+
+  const revealElements = [];
+  revealTargets.forEach(function (selector) {
+    document.querySelectorAll(selector).forEach(function (el) {
+      if (!el.classList.contains('reveal')) {
+        el.classList.add('reveal');
+        revealElements.push(el);
+      }
+    });
+  });
+
+  // Stagger cards within the same grid
+  document.querySelectorAll('.lab-grid, .services-grid, .manifesto-values').forEach(function (group) {
+    const children = Array.from(group.querySelectorAll('.reveal'));
+    children.forEach(function (child, i) {
+      child.style.transitionDelay = (i * 80) + 'ms';
+    });
+  });
+
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (prefersReduced || !('IntersectionObserver' in window)) {
+    revealElements.forEach(function (el) { el.classList.add('visible'); });
+  } else {
+    const observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    revealElements.forEach(function (el) { observer.observe(el); });
+  }
+
+  // ---------- Contact form ----------
+  const form = document.getElementById('contact-form');
+  const feedback = document.getElementById('form-feedback');
+
+  function showFeedback(type, message) {
+    if (!feedback) return;
+    feedback.className = 'form-feedback show ' + type;
+    feedback.textContent = message;
+  }
+  function clearFeedback() {
+    if (!feedback) return;
+    feedback.className = 'form-feedback';
+    feedback.textContent = '';
+  }
+
+  function getField(id) { return document.getElementById(id); }
+  function getError(id) { return document.getElementById(id); }
+
+  function setError(fieldId, message) {
+    const field = getField(fieldId);
+    const err = getError(fieldId + '-error');
+    if (field) field.classList.toggle('has-error', !!message);
+    if (err) err.textContent = message || '';
+  }
+
+  function clearError(fieldId) { setError(fieldId, ''); }
+
+  function isValidEmail(value) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+  }
+
+  function validateField(fieldId) {
+    const field = getField(fieldId);
+    if (!field) return true;
+    const value = field.value.trim();
+
+    if (fieldId === 'name') {
+      if (!value) { setError('name', 'من فضلك اكتب اسمك.'); return false; }
+      if (value.length < 2) { setError('name', 'الاسم قصير جداً.'); return false; }
+      clearError('name'); return true;
+    }
+    if (fieldId === 'email') {
+      if (!value) { setError('email', 'أحتاج بريدك الإلكتروني لأتمكن من الرد.'); return false; }
+      if (!isValidEmail(value)) { setError('email', 'تأكد من صيغة البريد (مثال: name@example.com).'); return false; }
+      clearError('email'); return true;
+    }
+    if (fieldId === 'message') {
+      if (!value) { setError('message', 'اكتب لي رسالتك حتى أعرف كيف أساعدك.'); return false; }
+      if (value.length < 10) { setError('message', 'الرسالة قصيرة جداً — أضف تفاصيل أكثر قليلاً.'); return false; }
+      clearError('message'); return true;
+    }
+    return true;
+  }
+
+  // Live validation after first blur
+  ['name', 'email', 'message'].forEach(function (id) {
+    const field = getField(id);
+    if (!field) return;
+    field.addEventListener('blur', function () {
+      if (field.value.trim().length > 0 || field.classList.contains('has-error')) {
+        validateField(id);
+      }
+    });
+    field.addEventListener('input', function () {
+      if (field.classList.contains('has-error')) {
+        validateField(id);
+      }
+    });
+  });
+
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      clearFeedback();
+
+      const nameValid = validateField('name');
+      const emailValid = validateField('email');
+      const messageValid = validateField('message');
+      const allValid = nameValid && emailValid && messageValid;
+
+      if (!allValid) {
+        const firstInvalid = form.querySelector('.has-error');
+        if (firstInvalid) firstInvalid.focus();
+        showFeedback('error', 'رجاءً راجع الحقول المبيّنة أعلاه.');
+        return;
+      }
+
+      const name = getField('name').value.trim();
+      const email = getField('email').value.trim();
+      const subject = (getField('subject').value.trim() || 'رسالة جديدة من موقع حبر');
+      const message = getField('message').value.trim();
+
+      const body = [
+        'الاسم: ' + name,
+        'البريد: ' + email,
+        '',
+        'الرسالة:',
+        message
+      ].join('\n');
+
+      const mailto = 'mailto:hello@hibr.studio'
+        + '?subject=' + encodeURIComponent(subject)
+        + '&body=' + encodeURIComponent(body);
+
+      showFeedback('success', 'تم تجهيز رسالتك. سيفتح بريدك الإلكتروني الآن لإرسالها.');
+      // Small delay so the user sees the confirmation
+      window.setTimeout(function () {
+        window.location.href = mailto;
+      }, 400);
+    });
+  }
+})();

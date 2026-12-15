@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="انضم إلى فريق حبر — نبحث عن مبدعين في الجزائر لبناء أعمال إبداعية حقيقية قريبة من الناس.">
+  <meta name="theme-color" content="#1934D1">
+  <title>انضم إلى فريق حبر | حبر</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=21">
+</head>
+<body class="apply-page page-enter">
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="التنقل الرئيسي">
+      <a class="brand" href="index.html" aria-label="حبر - الصفحة الرئيسية">
+        <img src="logo.svg" alt="حبر" class="brand-mark" width="120" height="46"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';">
+        <span class="brand-fallback" aria-hidden="true">
+          <span class="brand-fallback-icon">
+            <svg viewBox="0 0 32 32" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 2l3.5 6.5L26 10l-5 5.5L22.5 24 16 20l-6.5 4L11 15.5 6 10l6.5-1.5L16 2z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+              <circle cx="16" cy="14" r="2.5" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="brand-fallback-name">حبر</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">الرئيسية</a></li>
+          <li><a class="nav-link" href="lab.html">مختبر الأفكار</a></li>
+          <li><a class="nav-link" href="services.html">ما أقدمه</a></li>
+          <li><a class="nav-link" href="about.html">عن حبر</a></li>
+          <li><a class="nav-link is-active" href="apply.html" aria-current="page">التوظيف</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta" href="index.html#contact">
+          <span>لنجرّب فكرة معاً</span>
+          <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ==================== PAGE HEADER ==================== -->
+    <section class="apply-hero" aria-labelledby="apply-heading">
+      <div class="apply-hero-pattern" aria-hidden="true">
+        <svg class="zellige zellige-apply" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="zelligeApply" x="0" y="0" width="120" height="120" patternUnits="userSpaceOnUse">
+              <g fill="none" stroke="#1934D1" stroke-width="0.8">
+                <path d="M60 10 L70 30 L90 30 L74 44 L80 64 L60 52 L40 64 L46 44 L30 30 L50 30 Z"/>
+                <path d="M60 10 L60 30 M90 30 L70 30 M80 64 L74 44 M40 64 L60 52 M30 30 L46 44"/>
+                <circle cx="60" cy="60" r="8"/>
+                <path d="M0 60 L30 60 M90 60 L120 60 M60 0 L60 10 M60 110 L60 120"/>
+                <path d="M10 10 L30 30 M90 30 L110 10 M10 110 L30 90 M90 90 L110 110"/>
+                <rect x="22" y="52" width="16" height="16" transform="rotate(45 30 60)"/>
+                <rect x="82" y="52" width="16" height="16" transform="rotate(45 90 60)"/>
+                <path d="M30 0 L30 10 L10 10 M90 0 L90 10 L110 10 M30 120 L30 110 L10 110 M90 120 L90 110 L110 110"/>
+              </g>
+              <g fill="#1934D1" opacity="0.35">
+                <circle cx="30" cy="30" r="1.5"/>
+                <circle cx="90" cy="30" r="1.5"/>
+                <circle cx="30" cy="90" r="1.5"/>
+                <circle cx="90" cy="90" r="1.5"/>
+                <circle cx="60" cy="60" r="1.5"/>
+              </g>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#zelligeApply)"/>
+        </svg>
+      </div>
+      <div class="container apply-hero-inner">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>التوظيف</span></p>
+        <h1 class="apply-title" id="apply-heading">انضم إلى فريق <span class="ink-stroke">حبر</span></h1>
+        <p class="apply-lead">
+          رانا نبنيو الفريق من الصفر في الجزائر، ونحوسو على شركاء مبدعين يخدمو بالقلب ويفهمو عقلية السوق تاعنا.
+          ما نحتاجوش كمال — نحتاجو ناس صادقة، حابة تتعلّم وتبني حاجة حقيقية.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== WORK CULTURE ==================== -->
+    <section class="section work-culture" aria-labelledby="culture-heading">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>كيفاش نخدمو مع بعض</span></p>
+            <h2 class="section-title" id="culture-heading">شغلك مع حبر<br><span class="title-muted">مرن، صادق، وبلا بيروقراطية.</span></h2>
+          </div>
+          <p class="section-lead">
+            ما عندناش مكاتب رسمية ولا ساعات صارمة. عندنا ثقة، ووضوح من أول يوم.
+          </p>
+        </div>
+
+        <div class="culture-grid">
+          <article class="culture-card">
+            <div class="culture-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="culture-title">مرونة حقيقية</h3>
+            <p class="culture-desc">دوام حسب المشروع، من وين ما كنت في الجزائر. المهم هو الجودة والمواعيد، مش عدد الساعات ولا البلاصة.</p>
+          </article>
+
+          <article class="culture-card">
+            <div class="culture-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="culture-title">شراكة موش استخدام</h3>
+            <p class="culture-desc">ما نسميوكش «موظف». نتقاسمو القرارات، نحكيو بصراحة، ونبنيو حاجة نكونو كلنا فخورين بيها.</p>
+          </article>
+
+          <article class="culture-card">
+            <div class="culture-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z"/></svg>
+            </div>
+            <h3 class="culture-title">تعلّم بالتطبيق</h3>
+            <p class="culture-desc">كل مشروع فرصة جديدة. نجرّبو، نخطاو، نتعلمو، ونحسّنو. ما عندناش «الصح والغلط» — عندنا «التجربة والنتيجة».</p>
+          </article>
+
+          <article class="culture-card">
+            <div class="culture-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h3 class="culture-title">شفافية مطلقة</h3>
+            <p class="culture-desc">الميزانيات، المواعيد، التحديات — الكل واضح من الأول. ما عندناش مفاجآت ولا وعود ما نقدرش نوفيو بيها.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== APPLICATION ==================== -->
+    <section class="section apply-section" aria-labelledby="form-heading">
+      <div class="container apply-layout">
+        <!-- Role info (dynamic) -->
+        <aside class="role-panel" aria-label="تفاصيل الدور المختار">
+          <p class="role-panel-label">الدور المختار</p>
+          <h2 class="role-panel-title" id="role-title">مصمم جرافيك وهوية بصرية</h2>
+          <p class="role-panel-badge">
+            <span class="badge">دوام مرن / حسب المشروع</span>
+          </p>
+          <p class="role-panel-desc" id="role-desc">
+            نحوسو على عين فنية تهتم بالتفاصيل، وتعرف تحوّل فكرة ولا حكاية لهوية بصرية ومحتوى نظيف بلمسة جزائرية معاصرة.
+          </p>
+
+          <div class="role-panel-block">
+            <p class="role-panel-sub">واش راح نخدمو مع بعض</p>
+            <ul class="role-list" id="role-responsibilities">
+              <li>ترجمة أفكار "حبر" لهويات بصرية ومخرجات واضحة.</li>
+              <li>تصميم بوسترات ومحتوى بصري للسوشيال ميديا.</li>
+              <li>بناء لغة بصرية متناسقة تحمل روح جزائرية معاصرة.</li>
+            </ul>
+          </div>
+
+          <div class="role-panel-block">
+            <p class="role-panel-sub">واش نحوسو عليك</p>
+            <ul class="role-list" id="role-looking">
+              <li>حس بصري قوي واهتمام بالتفاصيل.</li>
+              <li>تقدر تحوّل فكرة ولا قصة لصورة مؤثرة.</li>
+              <li>ذوق نظيف يفهم البساطة وما يبالغش في الزخرفة.</li>
+            </ul>
+          </div>
+
+          <p class="role-panel-note">
+            <span class="promise-dot" aria-hidden="true"></span>
+            <span>المكان: الجزائر. العمل مرن وحسب المشروع.</span>
+          </p>
+        </aside>
+
+        <!-- Form -->
+        <div class="apply-form-wrap">
+          <div class="apply-form-head">
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>نموذج التقديم</span></p>
+            <h2 class="apply-form-title" id="form-heading">عرّفنا بروحك</h2>
+            <p class="apply-form-lead">عمّر المعلومات الأساسية، وخلي لنا رابط لأعمالك (أو ملف بسيط) باش نشوفو طريقتك وكيفاش تفكّر.</p>
+          </div>
+
+          <form class="contact-form apply-form" id="apply-form" novalidate>
+            <div class="form-field">
+              <label for="fullName" class="form-label">الاسم الكامل <span class="req">*</span></label>
+              <input type="text" id="fullName" name="fullName" class="form-input" autocomplete="name" placeholder="الاسم واللقب" required aria-required="true" aria-describedby="fullName-error">
+              <p class="field-error" id="fullName-error" role="status" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="contactInfo" class="form-label">البريد الإلكتروني أو رقم الهاتف / واتساب <span class="req">*</span></label>
+              <input type="text" id="contactInfo" name="contactInfo" class="form-input" autocomplete="email" placeholder="مثال: name@email.com أو 0550..." required aria-required="true" aria-describedby="contactInfo-error">
+              <p class="field-hint">اختار الوسيلة لي نقدرو نتواصلو بيها معاك بسرعة.</p>
+              <p class="field-error" id="contactInfo-error" role="status" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="role" class="form-label">الدور اللي راك تتقدّم عليه <span class="req">*</span></label>
+              <div class="select-wrap">
+                <select id="role" name="role" class="form-input form-select" required aria-required="true" aria-describedby="role-error">
+                  <option value="designer">مصمم جرافيك وهوية بصرية</option>
+                  <option value="writer">كاتب إبداعي بروح جزائرية</option>
+                </select>
+              </div>
+              <p class="field-error" id="role-error" role="status" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="city" class="form-label">الولاية / المدينة <span class="optional">(اختياري)</span></label>
+              <input type="text" id="city" name="city" class="form-input" autocomplete="address-level2" placeholder="مثال: الجزائر العاصمة، وهران...">
+            </div>
+
+            <div class="form-field">
+              <label for="portfolio" class="form-label">رابط معرض الأعمال (Portfolio / Behance / Instagram / Drive) <span class="optional">(اختياري)</span></label>
+              <input type="url" id="portfolio" name="portfolio" class="form-input" inputmode="url" autocomplete="url" placeholder="https:// (رابط أعمالك)" dir="ltr" aria-describedby="portfolio-hint portfolio-error">
+              <p class="field-hint" id="portfolio-hint">إذا ما عندكش رابط جاهز، لا مشكلة — تقدر تبعث ملف بسيط (PDF / صور) على hello@hibr.studio مع ذكر اسمك.</p>
+              <p class="field-error" id="portfolio-error" role="status" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="proudWork" class="form-label">احكينا في سطور على فكرة ولا عمل درته وتفتخر بيه <span class="req">*</span></label>
+              <textarea id="proudWork" name="proudWork" class="form-input form-textarea" rows="5" placeholder="احكينا ببساطة: الفكرة كانت شنية، واش درت، وعلاش تعني لك..." required aria-required="true" aria-describedby="proudWork-error"></textarea>
+              <p class="field-error" id="proudWork-error" role="status" aria-live="polite"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span class="btn-text">إرسال طلب الانضمام</span>
+              <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <p class="form-note">كي تبعث، راح يفتح البريد تاعك برسالة جاهزة — راجعها وابعثها. ما نطلبوش معطيات حساسة.</p>
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== POST-SUBMIT CONFIRMATION (shown after mailto) ==================== -->
+    <section class="section apply-success" id="apply-success" aria-labelledby="success-heading" style="display:none;">
+      <div class="container">
+        <div class="success-card">
+          <div class="success-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="#5A9A6A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h2 class="success-title" id="success-heading">تم تجهيز طلبك بنجاح ✨</h2>
+          <p class="success-desc">
+            سيفتح بريدك الإلكتروني الآن برسالة جاهزة فيها كل معلومة دريتها. <strong>راجعها بسرعة، اضغط إرسال، وانتهينا.</strong>
+          </p>
+          <div class="success-steps">
+            <div class="success-step">
+              <span class="step-num">1</span>
+              <span>بريدك يفتح برسالة معبأة آلياً</span>
+            </div>
+            <div class="success-step">
+              <span class="step-num">2</span>
+              <span>تتأكد من المعلومة وتضغط إرسال</span>
+            </div>
+            <div class="success-step">
+              <span class="step-num">3</span>
+              <span>نستلم الطلب و نرّد عليك في أقرب وقت</span>
+            </div>
+          </div>
+          <p class="success-note">
+            <span class="promise-dot" aria-hidden="true"></span>
+            نقرا كل طلب بنفسي، ونردّ بصراحة. حتى إذا ما كانش توافق، راح نردّك بحترام.
+          </p>
+          <a class="btn btn-primary" href="index.html" style="margin-top:var(--space-l);">
+            <span>العودة للرئيسية</span>
+            <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-mark">
+          <span class="footer-logo" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 2l3.5 6.5L26 10l-5 5.5L22.5 24 16 20l-6.5 4L11 15.5 6 10l6.5-1.5L16 2z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+              <circle cx="16" cy="14" r="2.5" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="footer-name">حبر</span>
+        </div>
+        <p class="footer-tagline">أفكار تتكلم بلسان الشارع.</p>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">تصفّح</p>
+        <ul class="footer-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="lab.html">مختبر الأفكار</a></li>
+          <li><a href="services.html">ما أقدمه</a></li>
+          <li><a href="about.html">عن حبر</a></li>
+          <li><a href="apply.html">التوظيف</a></li>
+          <li><a href="index.html#contact">تواصل</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">تواصل</p>
+        <ul class="footer-links">
+          <li><a href="mailto:hello@hibr.studio">hello@hibr.studio</a></li>
+          <li><a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" dir="ltr">@hibr.studio</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="footer-copy">© <span id="year"></span> حبر. صُنع بشغف في الجزائر.</p>
+      <p class="footer-note">بداية صغيرة، أفكار كبيرة.</p>
+    </div>
+  </footer>
+
+  <script src="script.js?v=21"></script>
+  <script src="apply.js?v=4"></script>
+</body>
+</html>
